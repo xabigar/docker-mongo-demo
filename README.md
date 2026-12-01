@@ -1,8 +1,3 @@
-# Demo: MongoDB con Docker y un programa de prueba
-
-Acompaña a las diapositivas «MongoDB con Docker», «Probarlo desde Node» y «¿Dónde se guardan los datos?».
-Necesitas Docker en marcha y Node 20 o superior. No hace falta instalar MongoDB.
-
 ## 1. Lanzar MongoDB
 
 ```bash
